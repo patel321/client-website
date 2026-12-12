@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riverbend Yoga Studio - Events &amp; Workshops</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <h1 class="site-title"><a href="index.html">Riverbend Yoga Studio</a></h1>
+            <nav aria-label="Primary Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services &amp; Classes</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="events.html" aria-current="page">Events &amp; Workshops</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section>
+            <h2>Monthly Workshop List</h2>
+            <p>Join our specialized weekend workshops designed to deepen your practice, focus on breathwork, or explore restorative stress relief.</p>
+
+            <figure>
+                <img src="images/yoga-workshop.jpg" alt="Students sitting in a circle during a weekend mindfulness and meditation workshop">
+                <figcaption>Participants exploring grounding breathing techniques during our monthly restorative workshop.</figcaption>
+            </figure>
+        </section>
+        <section>
+            <h2>Guided Breathing Experience</h2>
+            <p>Listen to a 30-second guided breathing audio sample to help center your mind right now.</p>
+            <audio controls>
+                <source src="media/yoga-breathing.mp3" type="audio/mpeg">
+                Your browser does not support the audio element. Please <a href="media/yoga-breathing.mp3">download the audio file</a> to listen to the guided breathing session.
+            </audio>
+        </section>
+        <section>
+            <h2>Request a Spot Interest Form</h2>
+            <p>Interested in joining an upcoming workshop or class? Fill out our interest form below and we will reach out to you!</p>
+
+            <form action="submit-form.php" method="POST">
+                <fieldset>
+                    <legend>Student Information</legend>
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label for="name">Your Name:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="email">Email Address:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Event &amp; Preferences</legend>
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label for="interest">Class or Event Interest:</label>
+                            <select id="interest" name="interest" required>
+                                <option value="">--Please select an option--</option>
+                                <option value="gentle">Gentle Yoga Class</option>
+                                <option value="vinyasa">Vinyasa Flow Class</option>
+                                <option value="restorative">Restorative Workshop</option>
+                                <option value="private">Private Session</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="experience">Experience Level:</label>
+                            <select id="experience" name="experience" required>
+                                <option value="">--Select your level--</option>
+                                <option value="beginner">Absolute Beginner</option>
+                                <option value="some">Some Experience</option>
+                                <option value="experienced">Experienced Practitioner</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <label for="contact-method">Preferred Contact Method:</label>
+                            <select id="contact-method" name="contact_method" required>
+                                <option value="">--Select preference--</option>
+                                <option value="email">Email</option>
+                                <option value="phone">Phone</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="4" cols="35" placeholder="Share any questions or accessibility needs..." required></textarea>
+                    </div>
+                </fieldset>
+                <button type="submit">Submit Request</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Riverbend Yoga Studio. All rights reserved.</p>
+    </footer>
+</body>
+</html>
