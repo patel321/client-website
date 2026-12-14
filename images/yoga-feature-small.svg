@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Gentle Flow">
+<rect width="1200" height="675" fill="#cfe0cb"/>
+<circle cx="600" cy="255" r="120" fill="#faf6ee"/>
+<path d="M150 560 Q600 360 1050 560 L1050 675 L150 675 Z" fill="#4f6f57" opacity="0.85"/>
+<path d="M600 430 C520 340 430 350 360 430 C460 470 550 470 600 430 C650 470 740 470 840 430 C770 350 680 340 600 430Z" fill="#faf6ee"/>
+<text x="600" y="620" text-anchor="middle" font-family="Georgia, serif" font-size="52" fill="#ffffff">Gentle Flow</text>
+</svg>
